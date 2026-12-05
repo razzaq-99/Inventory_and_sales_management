@@ -1,0 +1,15 @@
+fastapi[standard]
+uvicorn[standard]
+streamlit
+streamlit-cookies-controller
+sqlalchemy
+psycopg2-binary
+alembic
+python-dotenv
+pydantic
+email-validator
+bcrypt
+PyJWT
+requests
+pandas
+plotly
