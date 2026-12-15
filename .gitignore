@@ -1,0 +1,18 @@
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Database
+*.db
+
+# Streamlit
+.streamlit/
+
+# ZIP files
+*.zip
