@@ -59,10 +59,10 @@ CREATE DATABASE inventory_db;
 Create `backend/.env` with the database connection and a private JWT signing key:
 
 ```dotenv
-DATABASE_URL=postgresql://<username>:<password>@localhost:5432/inventory_db
+DATABASE_URL=postgresql://<username>:<password>@localhost:5432/DATABASE_NAME
 SECRET_KEY=<replace-with-a-long-random-secret>
-ALGORITHM=HS256
-ACCESS_TOKEN_EXPIRE_MINUTES=480
+ALGORITHM=YOUR_ALGORITHM
+ACCESS_TOKEN_EXPIRE_MINUTES=YOUR_EXPIRING_TIME
 ```
 
 The database itself must exist before startup. The backend creates its tables automatically when it starts.
@@ -70,7 +70,7 @@ The database itself must exist before startup. The backend creates its tables au
 To use SQLite instead, set `DATABASE_URL` in `backend/.env` to a SQLite URL, for example:
 
 ```dotenv
-DATABASE_URL=sqlite:///./inventory.db
+DATABASE_URL=sqlite:///./DATABASE_NAME
 ```
 
 ### Database migrations
