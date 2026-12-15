@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Inventory and Sales Tracker is a private, full-stack application for managing a product catalog, tracking stock changes, recording sales, and reviewing business performance. Each account's data is isolated. Stock is adjusted through recorded stock movements or sales, so inventory changes retain a history.
+Inventory and Sales Tracker is a full-stack application for managing a product catalog, tracking stock changes, recording sales, and reviewing business performance. Each account's data is isolated. Stock is adjusted through recorded stock movements or sales, so inventory changes retain a history.
 
 The backend is built with FastAPI, SQLAlchemy, and Pydantic. The Streamlit frontend communicates with the API and uses Plotly and Pandas for interactive reporting. PostgreSQL is the recommended database; SQLite can also be used by configuring a SQLite `DATABASE_URL`.
 
@@ -53,7 +53,7 @@ python -m pip install -r requirements.txt
 For PostgreSQL, start the database server and create a database, for example:
 
 ```sql
-CREATE DATABASE inventory_db;
+CREATE DATABASE DATABASE_NAME;
 ```
 
 Create `backend/.env` with the database connection and a private JWT signing key:
