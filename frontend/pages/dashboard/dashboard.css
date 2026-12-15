@@ -1,0 +1,6 @@
+div[data-testid="stPlotlyChart"],
+div[data-testid="stDataFrame"] {
+    border: 1px solid #334155;
+    border-radius: 0.7rem;
+    overflow: hidden;
+}

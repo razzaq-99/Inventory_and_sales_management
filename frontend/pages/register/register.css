@@ -1,0 +1,12 @@
+div[data-testid="stForm"] {
+    max-width: 430px;
+    margin: 0 auto;
+}
+
+div[data-testid="stFormSubmitButton"] > button {
+    width: 100%;
+}
+
+div[class*="st-key-auth-register-heading"] h3 {
+    text-align: center;
+}

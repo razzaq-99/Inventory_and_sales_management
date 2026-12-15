@@ -1,0 +1,12 @@
+div[data-testid="stTextInput"] input:disabled {
+    color: #0f172a !important;
+    -webkit-text-fill-color: #0f172a !important;
+    opacity: 1 !important;
+}
+
+.st-key-profile_details {
+    max-width: 760px;
+    background: #1e293b;
+    border-color: #334155;
+    border-radius: 0.8rem;
+}
