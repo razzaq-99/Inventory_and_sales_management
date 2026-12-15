@@ -1,0 +1,292 @@
+:root {
+    --inventory-bg: #0f172a;
+    --inventory-panel: #1e293b;
+    --inventory-panel-raised: #263449;
+    --inventory-border: #334155;
+    --inventory-text: #f8fafc;
+    --inventory-muted: #94a3b8;
+    --inventory-primary: #635bff;
+    --inventory-primary-hover: #5148e5;
+}
+
+.stApp,
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background: var(--inventory-bg);
+    color: var(--inventory-text);
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stToolbar"] {
+    right: 1rem;
+}
+
+.block-container {
+    max-width: 1500px;
+    padding-top: 1.4rem;
+    padding-bottom: 3rem;
+}
+
+h1, h2, h3, h4, p, label, [data-testid="stMarkdownContainer"] {
+    color: var(--inventory-text);
+}
+
+h1 {
+    font-size: 1.65rem;
+    font-weight: 700;
+}
+
+[data-testid="stCaptionContainer"],
+[data-testid="stMetricLabel"] {
+    color: var(--inventory-muted);
+}
+
+section[data-testid="stSidebar"] {
+    background: var(--inventory-panel);
+    border-right: 1px solid var(--inventory-border);
+}
+
+section[data-testid="stSidebar"] > div {
+    background: var(--inventory-panel);
+}
+
+section[data-testid="stSidebar"] h1 {
+    color: var(--inventory-primary);
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+section[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 0.35rem;
+}
+
+section[data-testid="stSidebar"] [role="radiogroup"] label {
+    min-height: 2.45rem;
+    padding: 0.45rem 0.7rem;
+    border-radius: 0.45rem;
+    transition: background-color 120ms ease, color 120ms ease;
+}
+
+section[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background: var(--inventory-panel-raised);
+}
+
+section[data-testid="stSidebar"] [role="radiogroup"] label:has([aria-checked="true"]) {
+    background: var(--inventory-primary);
+    color: white;
+}
+
+section[data-testid="stSidebar"] [role="radiogroup"] label:has([aria-checked="true"]) p {
+    color: white;
+    font-weight: 600;
+}
+
+div[data-testid="stSidebar"] div[class*="st-key-sidebar_profile_button"] button {
+    justify-content: flex-start;
+    min-height: 2.8rem;
+    padding-left: 0.9rem;
+    border-radius: 0.65rem;
+    font-weight: 700;
+    transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+
+div[data-testid="stSidebar"] div[class*="st-key-sidebar_profile_button"] button:not([kind="primary"]) {
+    background: linear-gradient(120deg, #263449, #312f5b);
+    border-color: #5148e5;
+    color: var(--inventory-text);
+}
+
+div[data-testid="stSidebar"] div[class*="st-key-sidebar_profile_button"] button:hover {
+    transform: translateY(-1px);
+    border-color: var(--inventory-primary);
+    box-shadow: 0 0.35rem 0.9rem rgba(99, 91, 255, 0.2);
+}
+
+div[data-testid="stMetric"] {
+    background: var(--inventory-panel);
+    border: 1px solid var(--inventory-border);
+    border-radius: 0.8rem;
+    padding: 1rem 1.15rem;
+    min-width: 0;
+    transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    transform: translateY(-3px);
+    border-color: var(--inventory-primary);
+    box-shadow: 0 0.5rem 1.4rem rgba(99, 91, 255, 0.16);
+}
+
+div[data-testid="stMetricValue"] {
+    color: var(--inventory-primary);
+    font-size: clamp(1.2rem, 1.8vw, 1.75rem) !important;
+    font-weight: 700;
+    line-height: 1.2;
+    overflow: visible;
+    white-space: nowrap;
+}
+
+div[data-testid="stMetricValue"] > div {
+    font-size: inherit !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    white-space: nowrap !important;
+}
+
+div[data-testid="stDataFrame"] {
+    overflow: hidden;
+    border: 1px solid var(--inventory-border);
+    border-radius: 0.7rem;
+    background: var(--inventory-panel);
+}
+
+div[data-testid="stForm"] {
+    background: var(--inventory-panel);
+    border: 1px solid var(--inventory-border);
+    border-radius: 0.8rem;
+    padding: 1.15rem;
+}
+
+div[data-baseweb="input"] > div,
+div[data-baseweb="textarea"] > div,
+div[data-baseweb="select"] > div {
+    background: #111b2d;
+    border-color: var(--inventory-border);
+    border-radius: 0.45rem;
+}
+
+div[data-baseweb="input"] input {
+    color: var(--inventory-text);
+}
+
+textarea,
+div[data-testid="stTextArea"] textarea,
+div[data-baseweb="textarea"] textarea {
+    color: #1e293b !important;
+    -webkit-text-fill-color: #1e293b !important;
+    opacity: 1 !important;
+}
+
+div[data-baseweb="input"]:focus-within > div,
+div[data-baseweb="textarea"]:focus-within > div,
+div[data-baseweb="select"]:focus-within > div {
+    border-color: var(--inventory-primary);
+    box-shadow: 0 0 0 1px var(--inventory-primary);
+}
+
+div[data-testid="stButton"] > button,
+div[data-testid="stFormSubmitButton"] > button {
+    border: 1px solid var(--inventory-border);
+    border-radius: 0.45rem;
+    background: var(--inventory-panel-raised);
+    color: var(--inventory-text);
+    font-weight: 600;
+    transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+div[data-testid="stButton"] > button:hover,
+div[data-testid="stFormSubmitButton"] > button:hover {
+    border-color: var(--inventory-primary);
+    color: white;
+}
+
+div[data-testid="stButton"] > button[kind="primary"],
+div[data-testid="stFormSubmitButton"] > button[kind="primary"] {
+    background: var(--inventory-primary);
+    border-color: var(--inventory-primary);
+    color: white;
+}
+
+div[data-testid="stButton"] > button[kind="primary"]:hover,
+div[data-testid="stFormSubmitButton"] > button[kind="primary"]:hover {
+    background: var(--inventory-primary-hover);
+    border-color: var(--inventory-primary-hover);
+}
+
+div[class*="st-key-show_register"] [data-testid="stButton"] > button,
+div[class*="st-key-back_to_login"] [data-testid="stButton"] > button {
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    color: var(--inventory-text) !important;
+}
+
+div[class*="st-key-show_register"] [data-testid="stButton"] > button:hover,
+div[class*="st-key-back_to_login"] [data-testid="stButton"] > button:hover {
+    background: transparent !important;
+    border-color: transparent !important;
+    color: var(--inventory-text) !important;
+}
+
+.auth-register-question {
+    display: flex;
+    align-items: center;
+    min-height: 2.5rem;
+    color: var(--inventory-muted);
+    font-size: 0.72rem;
+    white-space: nowrap;
+}
+
+div[data-testid="stTabs"] [role="tablist"] {
+    border-bottom: 1px solid var(--inventory-border);
+}
+
+div[data-testid="stTabs"] button[role="tab"][aria-selected="true"] {
+    color: var(--inventory-primary);
+}
+
+.feedback-message {
+    margin: 0.55rem 0;
+    padding: 0;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    font-weight: 600;
+}
+
+.feedback-success {
+    color: #86efac;
+}
+
+.feedback-error {
+    color: #fca5a5;
+}
+
+.feedback-warning {
+    color: #fcd34d;
+}
+
+.auth-brand {
+    margin: 3vh auto -1rem;
+    text-align: center;
+}
+
+.auth-brand-mark {
+    color: var(--inventory-primary);
+    font-size: 2.7rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.auth-brand h1 {
+    margin: 0.3rem 0;
+    font-size: 1.6rem;
+}
+
+.auth-brand p {
+    color: var(--inventory-muted);
+    margin-bottom: 0;
+}
+
+@media (max-width: 720px) {
+    .block-container {
+        padding: 1rem 0.8rem 2rem;
+    }
+
+    section[data-testid="stSidebar"] [role="radiogroup"] label {
+        padding: 0.35rem 0.5rem;
+    }
+}
